@@ -1,0 +1,30 @@
+<div class="container">
+    <div class="row1">
+        <label  for="planes">Selecciona Tú Rol: </label>
+        <select class="form-select" name="" id="Rol" [(ngModel)]="stat">
+            <option value="admin">Administrador</option>
+            <option value="editor">Editor</option>
+            <option value="lector">Lector</option>
+        </select>
+    </div>
+    <div class="row">
+        <div [ngSwitch]="stat">
+            <div *ngSwitchCase="'admin'">
+                <h1>Tú Rol Es: Administrador</h1><br>
+                <h2>Tienes Acceso A Todas las Funciones!!</h2>
+            </div>
+
+
+            <div *ngSwitchCase="'editor'">
+                <h1>Tú Rol Es: Editor</h1><br>
+                <h2>Puedes Editar Contenido!!</h2>
+            </div>
+
+            <div *ngSwitchCase="'lector'">
+                <h1>Tú Rol Es: Lector</h1><br>
+                <h2>Solo Puedes Ver Contenido!!</h2>
+            </div>
+            <div *ngSwitchDefault="">Seleccione un Rol para ver las opciones disponibles</div>
+        </div>
+    </div>
+</div>

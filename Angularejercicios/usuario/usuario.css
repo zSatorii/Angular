@@ -1,0 +1,16 @@
+.container {
+  width: 320px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.row {
+    margin-top: 20px;
+    background-color: gray;
+    border-radius: 12px;
+}
+
